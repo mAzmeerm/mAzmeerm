@@ -19,12 +19,13 @@ I'm a Diploma in Computer Science student at **UiTM Raub**, Malaysia, on the Dea
 
 `December 2026` · **[Live demo](https://cufo.netlify.app/)** · source private
 
-<a href="https://cufo.netlify.app/"><img src="assets/cufo.png" width="720" alt="CUFO upload screen with a drop zone for photos or a ZIP file" /></a>
+<a href="https://cufo.netlify.app/"><img src="assets/cufo.png" width="720" alt="CUFO sending a shoot: photos already sent are bright, and a panel shows the count and the time left" /></a>
 
 Drop in a whole shoot and start editing from the keepers.
 
 - Flags closed eyes, possible blur, underexposure and overexposure
-- Puts borderline photos under **Review** instead of guessing
+- Ticks the good photos for you, ready to download
+- Puts borderline photos under **Check yourself** instead of guessing
 - Accepts JPEG, HEIC and Sony RAW, loose or in a ZIP
 - Never changes or deletes the original photos
 
