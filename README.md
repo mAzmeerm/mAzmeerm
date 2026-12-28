@@ -37,6 +37,20 @@ Private code
 
 <br clear="both">
 
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-kejap-light.svg"><img src="assets/title-kejap-dark.svg" width="400" alt="Kejap: write it before it's gone"></picture></h3>
+
+<img src="assets/kejap.webp" align="right" width="400" alt="Three Kejap screens with sample data: today's to-dos, an idea being written, and a whiteboard sketch of a shelf">
+
+**An Android app that catches ideas from the lock screen,** without a PIN. Sort them later into to-dos, notes or a whiteboard.
+
+> It never asks Android for internet permission. Even meeting transcripts are written on the phone.
+
+Private code
+
+`Kotlin` `Jetpack Compose` `Room` `sherpa-onnx`
+
+<br clear="both">
+
 <h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-food-light.svg"><img src="assets/title-food-dark.svg" width="400" alt="Family Food Tracker: where we have eaten"></picture></h3>
 
 <a href="https://github.com/mAzmeerm/family-food-tracker"><img src="assets/family-food-tracker.webp" align="right" width="400" alt="Three Family Food Tracker screens with made-up places: a place with its reviews, the list, and the map"></a>
