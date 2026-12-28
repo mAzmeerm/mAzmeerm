@@ -39,7 +39,7 @@ Private code
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-kejap-light.svg"><img src="assets/title-kejap-dark.svg" width="400" alt="Kejap: write it before it's gone"></picture></h3>
 
-<img src="assets/kejap.webp" align="right" width="400" alt="Three Kejap screens with sample data: today's to-dos, an idea being written, and a whiteboard sketch of a shelf">
+<img src="assets/kejap.webp" align="right" width="400" alt="Three Kejap screens with sample data: today's to-dos with one of three done, an idea being written, and a whiteboard sketch of a shelf">
 
 **An Android app that catches ideas from the lock screen,** without a PIN. Sort them later into to-dos, notes or a whiteboard.
 
